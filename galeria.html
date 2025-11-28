@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Galería — CleanPro Services</title>
+    <meta name="description" content="Visualiza nuestros trabajos realizados y el antes/después de nuestros servicios." />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: var(--radius);
+            background: #ddd;
+            aspect-ratio: 1;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        .gallery-item svg {
+            width: 100%;
+            height: 100%;
+        }
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(11, 90, 111, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        .gallery-overlay i {
+            color: white;
+            font-size: 32px;
+        }
+    </style>
+</head>
+<body>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <div class="logo-section" onclick="window.location.href='index.html';" style="cursor: pointer;">
+            <img src="logo.png" alt="CleanPro Services Logo" class="logo-img" style="height:60px; margin-right:10px;">
+            <div>
+                <h2 class="logo-text">CleanPro Services</h2>
+                <p class="tagline">Limpieza Profesional de Confianza</p>
+            </div>
+        </div>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="servicios.html" class="nav-link">Servicios</a>
+            <a href="galeria.html" class="nav-link active">Galería</a>
+            <a href="contacto.html" class="nav-link">Contacto</a>
+        </nav>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main class="main-content">
+<!-- GALERÍA SECTION -->
+<section style="padding-top: 40px;">
+    <div class="wrap">
+        <div class="section-header">
+            <h1>Galería de Trabajos</h1>
+            <p>Visualiza nuestros proyectos realizados en diferentes tipos de espacios</p>
+        </div>
+
+        <!-- GALERÍA DE IMÁGENES -->
+        <div class="gallery-grid">
+            <!-- Galería Item 1 -->
+            <div class="gallery-item">
+                <img src="WhatsApp%20Image%202025-11-20%20at%207.05.55%20PM.jpeg" alt="Limpieza de Oficina" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+
+            <!-- Galería Item 2 (Casa) -->
+            <div class="gallery-item">
+                <img src="casa.png" alt="Limpieza en Casa — CleanPro Services" style="width:100%; height:100%; object-fit:cover; display:block;">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+
+            <!-- Galería Item 3 (Obra) -->
+            <div class="gallery-item">
+                <img src="obra.png" alt="Limpieza de Obra — CleanPro Services" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+
+            <!-- Galería Item 4 (Comercio) -->
+            <div class="gallery-item">
+                <img src="negocio.png" alt="Limpieza Comercial — CleanPro Services" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+
+            <!-- Galería Item 5 -->
+            <div class="gallery-item">
+                <img src="salon.png" alt="Limpieza de Salón — CleanPro Services" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+
+            <!-- Galería Item 6 (Hospital) -->
+            <div class="gallery-item">
+                <img src="hospital.png" alt="Limpieza de Hospital — CleanPro Services" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA SECTION -->
+        <div style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); color: white; padding: 60px 40px; border-radius: var(--radius); margin-top: 60px; text-align: center;">
+            <h2 style="font-size: 32px; margin-bottom: 20px;">¿Quieres que tu espacio se vea así?</h2>
+            <p style="font-size: 18px; margin-bottom: 30px; opacity: 0.9;">Solicita nuestros servicios ahora mismo</p>
+            <a href="contacto.html" class="btn btn-secondary" style="display: inline-block; padding: 12px 30px;">
+                <i class="fas fa-phone"></i> Contactarnos
+            </a>
+        </div>
+    </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>CleanPro Services</h4>
+                <p>Soluciones de limpieza profesional para empresas, hogares y obras.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CleanPro Services. Todos los derechos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="java.js"></script>
+</body>
+</html>

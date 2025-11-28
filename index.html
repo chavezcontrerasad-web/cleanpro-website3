@@ -1,0 +1,109 @@
+<!-- Cambio realizado: Se actualizó el número de teléfono a +52 477 849 7203 -->
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CleanPro Services — Servicios de Limpieza Profesional</title>
+    <meta name="description" content="Servicios de limpieza profesional para oficinas, hogares y obras. CleanPro Services - Calidad, puntualidad y opciones ecológicas." />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <div class="logo-section">
+            <img src="logo.png" alt="CleanPro Services Logo" class="logo-img" style="height:60px; margin-right:10px;">
+            <div>
+                <h2 class="logo-text">CleanPro Services</h2>
+                <p class="tagline">Limpieza Profesional de Confianza</p>
+            </div>
+        </div>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="servicios.html" class="nav-link">Servicios</a>
+            <a href="galeria.html" class="nav-link">Galería</a>
+            <a href="contacto.html" class="nav-link">Contacto</a>
+        </nav>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main class="main-content">
+<!-- HERO SECTION -->
+<section id="inicio" class="hero">
+    <div class="hero-content">
+        <div class="hero-text">
+            <h1 class="hero-title">Limpieza Profesional de Confianza</h1>
+            <p class="hero-subtitle">Servicios especializados para oficinas, hogares y obras. Calidad garantizada, puntualidad y opciones ecológicas.</p>
+            <div class="hero-cta">
+                <a class="btn btn-primary" href="contacto.html">
+                    <i class="fas fa-calendar-alt"></i> Solicitar Presupuesto
+                </a>
+                <!-- Botón modificado: Ver Catálogos -->
+                <button class="btn btn-secondary" id="verCatalogosBtn">
+                    <i class="fas fa-arrow-down"></i> Ver Catálogos
+                </button>
+            </div>
+            <div class="hero-features">
+                <div class="feature-item feature-item-wide">
+                    <i class="fas fa-phone"></i>
+                    <span>+52 477 849 7203</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+           <video autoplay muted playsinline loop class="hero-video" preload="auto">
+               <source src="copy_8EA01646-DDC1-4407-B51C-173EA2BA29F2.mp4" type="video/mp4">
+               Tu navegador no soporta la reproducción de video.
+           </video>
+        </div>
+    </div>
+</section>
+
+<!-- Modal para mostrar el PDF -->
+<div id="catalogoModal" style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100vw; height:100vh; background:rgba(0,0,0,0.7); align-items:center; justify-content:center;">
+    <div style="background:#fff; max-width:90vw; max-height:95vh; padding:16px; position:relative; box-shadow:0 6px 24px rgba(0,0,0,0.2); border-radius:8px;">
+        <button onclick="document.getElementById('catalogoModal').style.display='none';" style="position:absolute; top:12px; right:16px; font-size:22px; background:none; border:none; cursor:pointer;" aria-label="Cerrar">&times;</button>
+        <iframe src="Blue And White Illustrative Cleaning Services Flyer (1).pdf" width="800" height="600" style="border:none; width:80vw; max-width:1000px; height:70vh;"></iframe>
+    </div>
+</div>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>CleanPro Services</h4>
+                <p>Soluciones de limpieza profesional para empresas, hogares y obras.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CleanPro Services. Todos los derechos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="java.js"></script>
+<script>
+// Mostrar el PDF en modal al presionar el botón
+document.getElementById('verCatalogosBtn').addEventListener('click', function() {
+    document.getElementById('catalogoModal').style.display = 'flex';
+});
+</script>
+</body>
+</html>

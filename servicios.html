@@ -1,0 +1,146 @@
+<!-- Cambios: Se eliminó la sección de "Tarifas" (la lista y el título) de todos los servicios -->
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Servicios — CleanPro Services</title>
+    <meta name="description" content="Descubre todos nuestros servicios de limpieza profesional." />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <div class="logo-section" onclick="window.location.href='index.html';" style="cursor: pointer;">
+            <img src="logo.png" alt="CleanPro Services Logo" class="logo-img" style="height:60px; margin-right:10px;">
+            <div>
+                <h2 class="logo-text">CleanPro Services</h2>
+                <p class="tagline">Limpieza Profesional de Confianza</p>
+            </div>
+        </div>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="servicios.html" class="nav-link active">Servicios</a>
+            <a href="galeria.html" class="nav-link">Galería</a>
+            <a href="contacto.html" class="nav-link">Contacto</a>
+        </nav>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main class="main-content">
+<!-- SERVICIOS SECTION -->
+<section class="services-section" style="padding-top: 40px;">
+    <div class="wrap">
+        <div class="section-header">
+            <h1>Nuestros Servicios Base</h1>
+            <p>Ofrecemos soluciones de limpieza profesional adaptadas a tus necesidades.</p>
+        </div>
+
+        <div class="services-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px;">
+            <!-- Service 1: Limpieza Empresarial -->
+            <article class="service-card" style="border: 1px solid var(--border); border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow-sm); transition: var(--transition);">
+                <h3 style="font-size: 24px; margin-bottom: 15px; color: var(--primary);">Limpieza Empresarial</h3>
+                <p style="color: var(--text-muted); margin-bottom: 15px;">
+                    Servicio profesional para oficinas, consultorios, locales comerciales y espacios corporativos. Garantizamos ambientes seguros y presentables para clientes y empleados.
+                </p>
+                <strong>Duración:</strong>
+                <span style="color: var(--text-muted);">3 a 4 horas</span>
+                <br>
+                <strong>Precio base:</strong>
+                <span style="color: var(--text-muted);">$900 MXN</span>
+                <br><br>
+                <button class="btn btn-secondary" onclick="showServiceDetails('empresas')" style="width: 100%;">
+                    Ver Detalles Completos
+                </button>
+            </article>
+
+            <!-- Service 2: Limpieza Residencial -->
+            <article class="service-card" style="border: 1px solid var(--border); border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow-sm); transition: var(--transition);">
+                <h3 style="font-size: 24px; margin-bottom: 15px; color: var(--primary);">Limpieza Residencial</h3>
+                <p style="color: var(--text-muted); margin-bottom: 15px;">
+                    Limpieza integral en casas y departamentos, adaptada a rutinas diarias, mantenimiento semanal o limpiezas profundas, incluyendo áreas como cocina, baños, recámaras y más.
+                </p>
+                <strong>Duración:</strong>
+                <span style="color: var(--text-muted);">2 a 3 horas</span>
+                <br>
+                <strong>Precio base:</strong>
+                <span style="color: var(--text-muted);">$600 MXN</span>
+                <br><br>
+                <button class="btn btn-secondary" onclick="showServiceDetails('residencial')" style="width: 100%;">
+                    Ver Detalles Completos
+                </button>
+            </article>
+
+            <!-- Service 3: Post-Construcción -->
+            <article class="service-card" style="border: 1px solid var(--border); border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow-sm); transition: var(--transition);">
+                <h3 style="font-size: 24px; margin-bottom: 15px; color: var(--primary);">Post-Construcción</h3>
+                <p style="color: var(--text-muted); margin-bottom: 15px;">
+                    Retiro de residuos, polvo y manchas de obra. Limpieza y desinfección detallada para dejar el espacio listo para uso inmediato, tanto residencias como espacios comerciales.
+                </p>
+                <strong>Duración:</strong>
+                <span style="color: var(--text-muted);">Variable según el proyecto</span>
+                <br>
+                <strong>Precio:</strong>
+                <span style="color: var(--text-muted);">Cotización personalizada</span>
+                <br><br>
+                <button class="btn btn-secondary" onclick="showServiceDetails('post')" style="width: 100%;">
+                    Ver Detalles Completos
+                </button>
+            </article>
+        </div>
+
+        <!-- CTA SECTION -->
+        <div style="background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%); color: white; padding: 60px 40px; border-radius: var(--radius); margin-top: 60px; text-align: center;">
+            <h2 style="font-size: 32px; margin-bottom: 20px;">¿No encuentras lo que buscas?</h2>
+            <p style="font-size: 18px; margin-bottom: 30px; opacity: 0.9;">Contáctanos para consultar sobre servicios personalizados</p>
+            <a href="contacto.html" class="btn btn-secondary" style="display: inline-block; padding: 12px 30px;">
+                <i class="fas fa-envelope"></i> Solicitar Presupuesto
+            </a>
+        </div>
+    </div>
+</section>
+</main>
+
+<!-- MODALES -->
+<dialog id="serviceModal" class="modal">
+    <div class="modal-content">
+        <button class="modal-close" onclick="this.closest('dialog').close()">
+            <i class="fas fa-times"></i>
+        </button>
+        <div id="serviceModalContent"></div>
+    </div>
+</dialog>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>CleanPro Services</h4>
+                <p>Soluciones de limpieza profesional para empresas, hogares y obras.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CleanPro Services. Todos los derechos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="java.js"></script>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!-- Cambios realizados:
+1. Número de teléfono actualizado a +52 477 849 7203 (en icono y en input placeholder y href).
+2. Ubicación cambiada a León Guanajuato.
+-->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contacto — CleanPro Services</title>
+    <meta name="description" content="Ponte en contacto con CleanPro Services para solicitar tu presupuesto." />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <div class="logo-section" onclick="window.location.href='index.html';" style="cursor: pointer;">
+            <img src="logo.png" alt="CleanPro Services Logo" class="logo-img" style="height:60px; margin-right:10px;">
+            <div>
+                <h2 class="logo-text">CleanPro Services</h2>
+                <p class="tagline">Limpieza Profesional de Confianza</p>
+            </div>
+        </div>
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="index.html" class="nav-link">Inicio</a>
+            <a href="servicios.html" class="nav-link">Servicios</a>
+            <a href="galeria.html" class="nav-link">Galería</a>
+            <a href="contacto.html" class="nav-link active">Contacto</a>
+        </nav>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<main class="main-content">
+<!-- CONTACTO SECTION -->
+<section style="padding: 60px 0;">
+    <div class="wrap">
+        <div class="section-header">
+            <h1>Ponte en Contacto</h1>
+            <p>Solicita tu presupuesto o ponte en contacto con nosotros</p>
+        </div>
+
+        <div class="contact-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 50px;">
+            <!-- INFORMACIÓN DE CONTACTO -->
+            <div class="contact-info">
+                <div class="contact-item" style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 30px; padding: 20px; background: var(--light); border-radius: var(--radius);">
+                    <i class="fas fa-phone" style="font-size: 24px; color: var(--primary); margin-top: 5px;"></i>
+                    <div>
+                        <h4 style="margin: 0 0 10px 0; color: var(--primary); font-size: 18px;">Teléfono</h4>
+                        <p style="margin: 0;"><a href="tel:+524778497203" style="color: var(--primary); text-decoration: none; font-weight: 500;">+52 477 849 7203</a></p>
+                        <p style="margin: 5px 0 0 0; color: var(--text-muted); font-size: 14px;">Disponible de Lun - Sab: 7:00 - 18:00</p>
+                    </div>
+                </div>
+
+                <div class="contact-item" style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 30px; padding: 20px; background: var(--light); border-radius: var(--radius);">
+                    <i class="fas fa-envelope" style="font-size: 24px; color: var(--primary); margin-top: 5px;"></i>
+                    <div>
+                        <h4 style="margin: 0 0 10px 0; color: var(--primary); font-size: 18px;">Correo Electrónico</h4>
+                        <p style="margin: 0;"><a href="mailto:contacto@cleanpro.mx" style="color: var(--primary); text-decoration: none; font-weight: 500;">contacto@cleanpro.mx</a></p>
+                        <p style="margin: 5px 0 0 0; color: var(--text-muted); font-size: 14px;">Responderemos en máximo 24 horas</p>
+                    </div>
+                </div>
+
+                <div class="contact-item" style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 30px; padding: 20px; background: var(--light); border-radius: var(--radius);">
+                    <i class="fas fa-map-marker-alt" style="font-size: 24px; color: var(--primary); margin-top: 5px;"></i>
+                    <div>
+                        <h4 style="margin: 0 0 10px 0; color: var(--primary); font-size: 18px;">Ubicación</h4>
+                        <p style="margin: 0; font-weight: 500;">León Guanajuato</p>
+                        <p style="margin: 5px 0 0 0; color: var(--text-muted); font-size: 14px;">Cubrimos toda la zona metropolitana</p>
+                    </div>
+                </div>
+
+                <div class="contact-item" style="display: flex; align-items: flex-start; gap: 20px; margin-bottom: 30px; padding: 20px; background: var(--light); border-radius: var(--radius);">
+                    <i class="fas fa-clock" style="font-size: 24px; color: var(--primary); margin-top: 5px;"></i>
+                    <div>
+                        <h4 style="margin: 0 0 10px 0; color: var(--primary); font-size: 18px;">Horarios</h4>
+                        <p style="margin: 0;">Lunes - Sábado: 7:00 - 18:00</p>
+                        <p style="margin: 5px 0 0 0; color: var(--text-muted); font-size: 14px;">Domingos cerrado</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FORMULARIO DE CONTACTO -->
+            <form id="contactForm" class="contact-form">
+                <div class="form-group" style="margin-bottom: 20px;">
+                    <label for="nombre" style="display: block; margin-bottom: 8px; font-weight: 500; color: var(--primary);">Nombre completo*</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre" style="width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: var(--radius); font-family: inherit; font-size: 14px;">
+                </div>
+                <div class="form-group" style="margin-bottom: 20px;">
+                    <label for="email" style="display: block; margin-bottom: 8px; font-weight: 500; color: var(--primary);">Correo electrónico*</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@email.com" style="width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: var(--radius); font-family: inherit; font-size: 14px;">
+                </div>
+                <div class="form-group" style="margin-bottom: 20px;">
+                    <label for="telefono" style="display: block; margin-bottom: 8px; font-weight: 500; color: var(--primary);">Teléfono*</label>
+                    <input type="tel" id="telefono" name="telefono" required placeholder="+52 477 849 7203" style="width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: var(--radius); font-family: inherit; font-size: 14px;">
+                </div>
+                <div class="form-group" style="margin-bottom: 20px;">
+                    <label for="servicio" style="display: block; margin-bottom: 8px; font-weight: 500; color: var(--primary);">Servicio de interés*</label>
+                    <select id="servicio" name="servicio" required style="width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: var(--radius); font-family: inherit; font-size: 14px;">
+                        <option value="">Selecciona un servicio</option>
+                        <option value="empresas">Limpieza Empresarial</option>
+                        <option value="residencial">Limpieza Residencial</option>
+                        <option value="post">Post-Construcción</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+                <div class="form-group" style="margin-bottom: 20px;">
+                    <label for="mensaje" style="display: block; margin-bottom: 8px; font-weight: 500; color: var(--primary);">Mensaje*</label>
+                    <textarea id="mensaje" name="mensaje" required placeholder="Cuéntanos más sobre tu necesidad..." rows="5" style="width: 100%; padding: 12px; border: 1px solid var(--border); border-radius: var(--radius); font-family: inherit; font-size: 14px; resize: vertical;"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px; font-size: 16px;">
+                    <i class="fas fa-paper-plane"></i> Enviar Solicitud
+                </button>
+            </form>
+            <div id="formSuccess" style="display:none; margin-top:20px; color:var(--success); font-size:18px; font-weight:600; text-align:center;">
+                Solicitud Enviada<br>
+                <span style="font-size:16px; font-weight:500; display:block; margin-top:6px;">Nos Pondremos en Contacto</span>
+            </div>
+        </div>
+
+        <!-- MAPA -->
+        <div class="map-section" style="margin-top: 80px;">
+            <h2 style="text-align: center; font-size: 28px; color: var(--primary); margin-bottom: 40px;">Ubicación de Nuestras Sucursales</h2>
+            <iframe 
+                src="https://www.google.com/maps?hl=es&amp;q=21.105207,-101.5895852&amp;z=18&amp;output=embed"
+                width="100%" 
+                height="450" 
+                style="border:0; border-radius: var(--radius); box-shadow: var(--shadow-md);" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+            <p style="text-align:center; margin-top:10px;">
+                <a href="https://www.google.com/maps/@21.105207,-101.5895852,18.07z?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Abrir en Google Maps</a>
+            </p>
+        </div>
+    </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="wrap">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>CleanPro Services</h4>
+                <p>Soluciones de limpieza profesional para empresas, hogares y obras.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 CleanPro Services. Todos los derechos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="java.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const contactForm = document.getElementById('contactForm');
+    const formSuccess = document.getElementById('formSuccess');
+    if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            contactForm.style.display = 'none';
+            formSuccess.style.display = 'block';
+        });
+    }
+});
+</script>
+</body>
+</html>
